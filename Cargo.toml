@@ -1,0 +1,8 @@
+[package]
+name = "rust-guessing-game"
+version = "0.1.0"
+edition = "2026"
+authors = ["Vitor V. <ovitorvalente@gmail.com>"]
+description = "A simple guessing game implemented in Rust."
+
+[dependencies]
